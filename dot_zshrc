@@ -111,4 +111,3 @@ source $HOME/.config/op/plugins.sh
 setopt completealiases
 
 alias dotfiles='chezmoi'
-alias pulumi='GITHUB_TOKEN="$(gh auth token)" pulumi'
